@@ -1,0 +1,3 @@
+Riders were sent a tour of the classic Tour de France mountain Mont Ventoux after the laboratory tests. The riders with EPO in the body came in at the same time as the group who instead <a href="http://tophealthydiet.com/pure-testo-booster/">Pure Testo Booster</a> had a placebo in the form of saline. The study is double blinded and randomized, which means, among other things, that neither the rider nor the doctor at the time of the trial knew what treatment was given. It's the nicest way to do such research. READ ALSO: What 
+
+http://tophealthydiet.com/pure-testo-booster/
